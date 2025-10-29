@@ -91,8 +91,8 @@ To run this project locally, follow these steps:
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
-    cd <repository-directory>
+    git clone https://github.com/alfa-echo-niner-ait/ai-medical-bill-auditor.git
+    cd ai-medical-bill-auditor
     ```
 
 2.  **Install dependencies:**
@@ -112,7 +112,6 @@ To run this project locally, follow these steps:
 ## Disclaimer
 
 This tool is for informational purposes only and does not constitute financial or medical advice. The AI-generated audit is based on common billing errors and may not be exhaustive or entirely accurate. Always consult with your healthcare provider and insurance company for any billing concerns.
-
 
 ## Project by:
 
